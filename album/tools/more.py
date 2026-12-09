@@ -18,7 +18,11 @@ APP = Path(__file__).resolve().parents[1]
 PROJECTS = [
     ("https://joshbartlettband-web.github.io/felucca-rainbow/", "rainbow-mode.gif", "Rainbow mode",
      "A music toy for little hands, on the FM-1",
-     "A music toy for little hands on the M-VAVE FM-1. 94 friends, 21 beats and a color for every note."),
+     "A music toy for little hands on the M-VAVE FM-1. 101 friends, 21 beats and a color for every note."),
+    ("https://joshbartlettband-web.github.io/rainbow-wave/", "rainbow-wave.gif", "Rainbow Wave",
+     "Rainbow mode's friends as wavetables, on the FM-1",
+     "Firmware for the M-VAVE FM-1 with Rainbow mode's friends. Each one is a wave that changes shape as the note "
+     "plays, and the screen shows it as a rainbow landscape."),
     ("https://joshbartlettband-web.github.io/Double-Rainbow/", "double-rainbow.gif", "Double Rainbow",
      "Synth characters for the FM-1, ten and up",
      "Firmware for the M-VAVE FM-1. 24 sounds got out of the Keeper's jars, and each one is a real synth engine you "
